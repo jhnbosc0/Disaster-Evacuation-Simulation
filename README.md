@@ -6,6 +6,23 @@ This project presents a Python-based disaster evacuation simulation that models 
 
 The simulation represents three categories of people: calm, panicked, and assisted individuals. Each category is assigned a different movement speed to represent variations in evacuation behaviour.
 
+
+## Simulation Visualizations
+
+### Building Layout
+![Building Layout](images/building_layout.png)
+
+### Evacuation Simulation
+![Evacuation Simulation](images/evacuation_simulation.png)
+
+
+## Project Presentation
+
+A PowerPoint presentation explaining the project, simulation methodology, A* pathfinding approach, and results.
+
+[View / Download Project Presentation](presentation/Disaster_Evacuation_Presentation.pptx)
+
+
 ## Key Features
 
 - **Grid-Based Building Environment:** A 45 × 65 grid representing a building layout with walls, internal partitions, obstacles, and multiple exits.
